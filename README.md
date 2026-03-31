@@ -28,9 +28,9 @@ python main.py
 ## 🧪 Example
 
 Input:
-3 people → Ayaan, Parth, Arjun  
+3 people → Ayan, Parth, Arjun  
 Expenses:
-Ayaan → 1000  
+Ayan → 1000  
 Parth → 500  
 
 Output:
@@ -39,8 +39,8 @@ Parth should pay ₹166.67
 Arjun should pay ₹166.67  
 
 Settlements:
-Parth pays Ayaan ₹166.67  
-Arjun pays Ayaan ₹166.67  
+Parth pays Ayan ₹166.67  
+Arjun pays Ayan ₹166.67  
 
 ## 📈 Future Scope
 - Add GUI interface
@@ -49,4 +49,4 @@ Arjun pays Ayaan ₹166.67
 - Data saving functionality
 
 ## 👨‍💻 Author
-Ayan
+Ayan(Ion26)
