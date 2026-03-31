@@ -17,7 +17,7 @@ SplitSmart is a CLI-based Python application that helps users split expenses amo
 ## ▶️ How to Run
 
 1. Clone the repository:
-git clone https://github.com/Ion26/SplitSmart.git
+git clone https://github.com/Ion26/SplitSmart-Final
 
 2. Navigate to the project folder:
 cd SplitSmart
